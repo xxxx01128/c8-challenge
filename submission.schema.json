@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Submission",
+  "type": "object",
+  "required": ["student", "challenge", "files", "status"],
+  "properties": {
+    "student": { "type": "string" },
+    "challenge": { "type": "string" },
+    "timestamp": { "type": ["string", "null"] },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "path"],
+        "properties": {
+          "name": { "type": "string" },
+          "path": { "type": ["string", "null"] },
+          "declared_at": { "type": "string" },
+          "msg_id": { "type": "string" }
+        }
+      }
+    },
+    "status": { "type": "string", "enum": ["received", "reviewing", "accepted", "needs_revision"] },
+    "missing": { "type": "array", "items": { "type": "string" } },
+    "completeness": { "type": "number" }
+  },
+  "additionalProperties": true
+}

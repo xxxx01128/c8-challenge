@@ -1,0 +1,92 @@
+# 群与成员映射
+# 本文件由 tools/build_config.py 从 group_config.json 生成，不要手改。
+group:
+  name: AI+X 实验班 Elite20｜2026 春季班
+  group_id: elite20_2026spring
+  note: 示例群配置。真实使用时把 wechat_id 换成从本地库导出的 wxid，其余字段保持不变。
+teacher:
+  - wechat_id: wxid_t01
+    nickname: 班主任·王老师
+  - wechat_id: wxid_t02
+    nickname: 助教·李老师
+students:
+  - name: 刘衡慧
+    wechat_id: wxid_lhh
+    major: 数据科学
+    enrollment_date: 2026-03-02
+  - name: 赵艺涵
+    wechat_id: wxid_zyh
+    major: 计算机
+    enrollment_date: 2026-03-02
+  - name: 张三
+    wechat_id: wxid_zs
+    major: 电子信息
+    enrollment_date: 2026-03-02
+  - name: 李四
+    wechat_id: wxid_ls
+    major: 数学
+    enrollment_date: 2026-03-02
+  - name: 王五
+    wechat_id: wxid_ww
+    major: 机械
+    enrollment_date: 2026-03-02
+  - name: 陈晨
+    wechat_id: wxid_cc
+    major: 统计学
+    enrollment_date: 2026-03-02
+  - name: 林晓
+    wechat_id: wxid_lx
+    major: 新闻传播
+    enrollment_date: 2026-03-02
+  - name: 周舟
+    wechat_id: wxid_zz
+    major: 计算机
+    enrollment_date: 2026-03-02
+  - name: 吴迪
+    wechat_id: wxid_wd
+    major: 金融
+    enrollment_date: 2026-03-02
+  - name: 郑楠
+    wechat_id: wxid_zn
+    major: 自动化
+    enrollment_date: 2026-03-02
+  - name: 孙悦
+    wechat_id: wxid_sy
+    major: 教育学
+    enrollment_date: 2026-03-02
+  - name: 马睿
+    wechat_id: wxid_mr
+    major: 软件工程
+    enrollment_date: 2026-03-02
+  - name: 胡可
+    wechat_id: wxid_hk
+    major: 视觉传达
+    enrollment_date: 2026-03-02
+  - name: 高远
+    wechat_id: wxid_gy
+    major: 物理
+    enrollment_date: 2026-03-02
+  - name: 徐宁
+    wechat_id: wxid_xn
+    major: 化学
+    enrollment_date: 2026-03-02
+  - name: 何欢
+    wechat_id: wxid_hh
+    major: 英语
+    enrollment_date: 2026-03-02
+  - name: 罗一
+    wechat_id: wxid_ly
+    major: 建筑
+    enrollment_date: 2026-03-02
+  - name: 谢然
+    wechat_id: wxid_xr
+    major: 生物
+    enrollment_date: 2026-03-02
+  - name: 唐棠
+    wechat_id: wxid_tt
+    major: 法学
+    enrollment_date: 2026-03-02
+  - name: 冯凯
+    wechat_id: wxid_fk
+    major: 土木
+    enrollment_date: 2026-03-02

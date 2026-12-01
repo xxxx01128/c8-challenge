@@ -1,0 +1,419 @@
+{
+  "total": 23,
+  "high_quality": 8,
+  "by_tag": {
+    "C2": 1,
+    "C2A": 1,
+    "C3": 1,
+    "C4": 5,
+    "C4A": 1,
+    "C4C": 1,
+    "C6": 2,
+    "C6A": 1,
+    "C7": 2,
+    "C8": 2,
+    "GitHub": 5,
+    "命名规范": 8,
+    "数据导出": 3,
+    "文档写作": 7,
+    "环境配置": 6,
+    "评测标准": 4
+  },
+  "pairs": [
+    {
+      "question": "为什么我的LaTeX 排版结果和示例不一样？",
+      "answer": "我也卡在这里，后来换了 Python 3.11 就好了。",
+      "asker": "高远",
+      "answerer": "李四",
+      "topic_tags": [],
+      "quality_score": 0.7,
+      "link": "reply_to",
+      "challenge_ref": "C2",
+      "asked_at": "2026-05-11T15:33:00+08:00",
+      "answered_at": "2026-05-11T15:39:00+08:00",
+      "q_msg_id": "m00021",
+      "a_msg_id": "m00022"
+    },
+    {
+      "question": "网页部署要用哪个版本的工具？我这台机器装不上。",
+      "answer": "截止时间是 5月15日，最好提前一天交。",
+      "asker": "周舟",
+      "answerer": "徐宁",
+      "topic_tags": [
+        "环境配置"
+      ],
+      "quality_score": 0.6,
+      "link": "reply_to",
+      "challenge_ref": "C6",
+      "asked_at": "2026-05-11T11:00:00+08:00",
+      "answered_at": "2026-05-11T11:24:00+08:00",
+      "q_msg_id": "m00007",
+      "a_msg_id": "m00008"
+    },
+    {
+      "question": "C4A 的自动评分我不太确定，请问要按什么格式交？",
+      "answer": "我理解是评分 rubric必须先定验收标准，不然越写越发散，不一定对。",
+      "asker": "林晓",
+      "answerer": "王五",
+      "topic_tags": [
+        "命名规范",
+        "评测标准",
+        "C4",
+        "C4A"
+      ],
+      "quality_score": 0.6,
+      "link": "reply_to",
+      "challenge_ref": "C4A",
+      "asked_at": "2026-05-11T14:33:00+08:00",
+      "answered_at": "2026-05-11T14:52:00+08:00",
+      "q_msg_id": "m00017",
+      "a_msg_id": "m00018"
+    },
+    {
+      "question": "C4C 的答案核对我不太确定，请问要按什么格式交？",
+      "answer": "截止时间是 5月15日，最好提前一天交。",
+      "asker": "郑楠",
+      "answerer": "冯凯",
+      "topic_tags": [
+        "命名规范",
+        "C4",
+        "C4C"
+      ],
+      "quality_score": 0.6,
+      "link": "reply_to",
+      "challenge_ref": "C4C",
+      "asked_at": "2026-05-11T20:06:00+08:00",
+      "answered_at": "2026-05-11T20:23:00+08:00",
+      "q_msg_id": "m00032",
+      "a_msg_id": "m00033"
+    },
+    {
+      "question": "有人知道 C4 的截止时间是几号吗？",
+      "answer": "可以看看GitHub 上的 sqlcipher 示例，我就是照着改的。",
+      "asker": "李四",
+      "answerer": "吴迪",
+      "topic_tags": [
+        "GitHub",
+        "数据导出",
+        "C4"
+      ],
+      "quality_score": 0.6,
+      "link": "reply_to",
+      "challenge_ref": "C4",
+      "asked_at": "2026-05-13T09:47:00+08:00",
+      "answered_at": "2026-05-13T10:31:00+08:00",
+      "q_msg_id": "m00112",
+      "a_msg_id": "m00113"
+    },
+    {
+      "question": "为什么我的AAR 模板结果和示例不一样？",
+      "answer": "可以看看GitHub 上的 sqlcipher 示例，我就是照着改的。",
+      "asker": "孙悦",
+      "answerer": "谢然",
+      "topic_tags": [
+        "GitHub",
+        "数据导出",
+        "文档写作"
+      ],
+      "quality_score": 0.6,
+      "link": "reply_to",
+      "challenge_ref": "C8",
+      "asked_at": "2026-05-13T10:45:00+08:00",
+      "answered_at": "2026-05-13T10:51:00+08:00",
+      "q_msg_id": "m00114",
+      "a_msg_id": "m00115"
+    },
+    {
+      "question": "请问真实项目这一步怎么做？我跑出来一直报错。",
+      "answer": "我试过，真实项目要先装 GitHub Actions 再跑，不然会报错。",
+      "asker": "胡可",
+      "answerer": "谢然",
+      "topic_tags": [
+        "环境配置",
+        "GitHub"
+      ],
+      "quality_score": 0.6,
+      "link": "reply_to",
+      "challenge_ref": "C8",
+      "asked_at": "2026-05-13T12:14:00+08:00",
+      "answered_at": "2026-05-13T12:19:00+08:00",
+      "q_msg_id": "m00118",
+      "a_msg_id": "m00119"
+    },
+    {
+      "question": "老师，C4 能不能晚一天交？",
+      "answer": "截止时间是 5月17日，最好提前一天交。",
+      "asker": "罗一",
+      "answerer": "赵艺涵",
+      "topic_tags": [
+        "C4"
+      ],
+      "quality_score": 0.6,
+      "link": "reply_to",
+      "challenge_ref": "C4",
+      "asked_at": "2026-05-13T12:35:00+08:00",
+      "answered_at": "2026-05-13T12:38:00+08:00",
+      "q_msg_id": "m00120",
+      "a_msg_id": "m00121"
+    },
+    {
+      "question": "想问一下，C8 需要提交 AI 日志吗？",
+      "answer": "我这边是这样做的：先跑通最小例子，再补AAR 模板，就通了。",
+      "asker": "张三",
+      "answerer": "罗一",
+      "topic_tags": [
+        "命名规范",
+        "文档写作",
+        "C8"
+      ],
+      "quality_score": 0.55,
+      "link": "reply_to",
+      "challenge_ref": "C8",
+      "asked_at": "2026-05-11T08:11:00+08:00",
+      "answered_at": "2026-05-11T08:27:00+08:00",
+      "q_msg_id": "m00001",
+      "a_msg_id": "m00002"
+    },
+    {
+      "question": "请问AAR 模板这一步怎么做？我跑出来一直报错。",
+      "answer": "可以看看DeepMind 的 AGI 综述，我就是照着改的。",
+      "asker": "陈晨",
+      "answerer": "李四",
+      "topic_tags": [
+        "环境配置",
+        "文档写作"
+      ],
+      "quality_score": 0.55,
+      "link": "reply_to",
+      "challenge_ref": "C8",
+      "asked_at": "2026-05-11T09:14:00+08:00",
+      "answered_at": "2026-05-11T09:41:00+08:00",
+      "q_msg_id": "m00004",
+      "a_msg_id": "m00005"
+    },
+    {
+      "question": "这个触发词我推导不出来，有没有推荐的资料？",
+      "answer": "我理解是SKILL.md必须先定验收标准，不然越写越发散，不一定对。",
+      "asker": "王五",
+      "answerer": "胡可",
+      "topic_tags": [
+        "评测标准"
+      ],
+      "quality_score": 0.55,
+      "link": "reply_to",
+      "challenge_ref": "C4",
+      "asked_at": "2026-05-11T13:32:00+08:00",
+      "answered_at": "2026-05-11T13:48:00+08:00",
+      "q_msg_id": "m00014",
+      "a_msg_id": "m00015"
+    },
+    {
+      "question": "C3C 的互教记录我不太确定，请问要按什么格式交？",
+      "answer": "我试过，互教记录要先装 wechat-cli 再跑，不然会报错。",
+      "asker": "孙悦",
+      "answerer": "林晓",
+      "topic_tags": [
+        "环境配置",
+        "命名规范",
+        "数据导出",
+        "C3"
+      ],
+      "quality_score": 0.55,
+      "link": "reply_to",
+      "challenge_ref": "C3C",
+      "asked_at": "2026-05-11T16:42:00+08:00",
+      "answered_at": "2026-05-11T17:02:00+08:00",
+      "q_msg_id": "m00025",
+      "a_msg_id": "m00026"
+    },
+    {
+      "question": "有人知道 C2A 的截止时间是几号吗？",
+      "answer": "我这边是这样做的：先跑通最小例子，再补AGI 认知维度，就通了。",
+      "asker": "谢然",
+      "answerer": "周舟",
+      "topic_tags": [
+        "C2",
+        "C2A"
+      ],
+      "quality_score": 0.55,
+      "link": "reply_to",
+      "challenge_ref": "C2A",
+      "asked_at": "2026-05-11T21:27:00+08:00",
+      "answered_at": "2026-05-11T22:05:00+08:00",
+      "q_msg_id": "m00036",
+      "a_msg_id": "m00037"
+    },
+    {
+      "question": "C6 的演示模式我不太确定，请问要按什么格式交？",
+      "answer": "可以看看DeepMind 的 AGI 综述，我就是照着改的。",
+      "asker": "罗一",
+      "answerer": "何欢",
+      "topic_tags": [
+        "命名规范",
+        "C6"
+      ],
+      "quality_score": 0.55,
+      "link": "reply_to",
+      "challenge_ref": "C6",
+      "asked_at": "2026-05-13T03:41:00+08:00",
+      "answered_at": "2026-05-13T04:24:00+08:00",
+      "q_msg_id": "m00097",
+      "a_msg_id": "m00098"
+    },
+    {
+      "question": "C4 的技能封装我不太确定，请问要按什么格式交？",
+      "answer": "可以看看《KSTAR 循环手册》，我就是照着改的。",
+      "asker": "唐棠",
+      "answerer": "孙悦",
+      "topic_tags": [
+        "命名规范",
+        "C4"
+      ],
+      "quality_score": 0.55,
+      "link": "reply_to",
+      "challenge_ref": "C4",
+      "asked_at": "2026-05-13T08:25:00+08:00",
+      "answered_at": "2026-05-13T08:57:00+08:00",
+      "q_msg_id": "m00108",
+      "a_msg_id": "m00109"
+    },
+    {
+      "question": "为什么我的图表结果和示例不一样？",
+      "answer": "可以看看《KSTAR 循环手册》，我就是照着改的。",
+      "asker": "孙悦",
+      "answerer": "王五",
+      "topic_tags": [],
+      "quality_score": 0.55,
+      "link": "reply_to",
+      "challenge_ref": null,
+      "asked_at": "2026-05-13T09:01:00+08:00",
+      "answered_at": "2026-05-13T09:20:00+08:00",
+      "q_msg_id": "m00110",
+      "a_msg_id": "m00111"
+    },
+    {
+      "question": "C7 的公众号排版我不太确定，请问要按什么格式交？",
+      "answer": "我理解是公众号排版必须先定验收标准，不然越写越发散，不一定对。",
+      "asker": "唐棠",
+      "answerer": "何欢",
+      "topic_tags": [
+        "命名规范",
+        "评测标准",
+        "C7"
+      ],
+      "quality_score": 0.55,
+      "link": "reply_to",
+      "challenge_ref": "C7",
+      "asked_at": "2026-05-13T12:44:00+08:00",
+      "answered_at": "2026-05-13T13:02:00+08:00",
+      "q_msg_id": "m00122",
+      "a_msg_id": "m00123"
+    },
+    {
+      "question": "这个git 分支我推导不出来，有没有推荐的资料？",
+      "answer": "可以看看群文件里的模板，我就是照着改的。",
+      "asker": "李四",
+      "answerer": "周舟",
+      "topic_tags": [
+        "GitHub",
+        "评测标准",
+        "文档写作"
+      ],
+      "quality_score": 0.45,
+      "link": "reply_to",
+      "challenge_ref": "C5A",
+      "asked_at": "2026-05-11T12:41:00+08:00",
+      "answered_at": "2026-05-11T12:44:00+08:00",
+      "q_msg_id": "m00010",
+      "a_msg_id": "m00011"
+    },
+    {
+      "question": "有人知道 C7 的截止时间是几号吗？",
+      "answer": "AI 日志要交，模板在群文件里。",
+      "asker": "胡可",
+      "answerer": "王五",
+      "topic_tags": [
+        "文档写作",
+        "C7"
+      ],
+      "quality_score": 0.45,
+      "link": "reply_to",
+      "challenge_ref": "C7",
+      "asked_at": "2026-05-11T18:07:00+08:00",
+      "answered_at": "2026-05-11T18:52:00+08:00",
+      "q_msg_id": "m00028",
+      "a_msg_id": "m00029"
+    },
+    {
+      "question": "中文包要用哪个版本的工具？我这台机器装不上。",
+      "answer": "可以看看群文件里的模板，我就是照着改的。",
+      "asker": "何欢",
+      "answerer": "吴迪",
+      "topic_tags": [
+        "环境配置",
+        "文档写作"
+      ],
+      "quality_score": 0.45,
+      "link": "reply_to",
+      "challenge_ref": "C1",
+      "asked_at": "2026-05-11T23:20:00+08:00",
+      "answered_at": "2026-05-11T23:38:00+08:00",
+      "q_msg_id": "m00039",
+      "a_msg_id": "m00040"
+    },
+    {
+      "question": "老师，C8 能不能晚一天交？",
+      "answer": "AI 日志要交，模板在群文件里。",
+      "asker": "何欢",
+      "answerer": "冯凯",
+      "topic_tags": [
+        "文档写作",
+        "C8"
+      ],
+      "quality_score": 0.45,
+      "link": "reply_to",
+      "challenge_ref": "C8",
+      "asked_at": "2026-05-13T02:38:00+08:00",
+      "answered_at": "2026-05-13T03:09:00+08:00",
+      "q_msg_id": "m00095",
+      "a_msg_id": "m00096"
+    },
+    {
+      "question": "请问commit 规范这一步怎么做？我跑出来一直报错。",
+      "answer": "可以看看老师上周的讲义，我就是照着改的。",
+      "asker": "唐棠",
+      "answerer": "王五",
+      "topic_tags": [
+        "环境配置",
+        "GitHub"
+      ],
+      "quality_score": 0.45,
+      "link": "reply_to",
+      "challenge_ref": "C5A",
+      "asked_at": "2026-05-13T05:02:00+08:00",
+      "answered_at": "2026-05-13T05:20:00+08:00",
+      "q_msg_id": "m00099",
+      "a_msg_id": "m00100"
+    },
+    {
+      "question": "想问一下，C6A 需要提交 AI 日志吗？",
+      "answer": "截止时间是 5月3日，最好提前一天交。",
+      "asker": "刘衡慧",
+      "answerer": "孙悦",
+      "topic_tags": [
+        "命名规范",
+        "C6",
+        "C6A"
+      ],
+      "quality_score": 0.45,
+      "link": "reply_to",
+      "challenge_ref": "C6A",
+      "asked_at": "2026-05-13T11:36:00+08:00",
+      "answered_at": "2026-05-13T11:43:00+08:00",
+      "q_msg_id": "m00116",
+      "a_msg_id": "m00117"
+    }
+  ],
+  "unanswered": [],
+  "generated_at": "2026-12-02T02:29:44+08:00"
+}

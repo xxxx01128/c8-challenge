@@ -1,0 +1,763 @@
+{
+  "generated_at": "2026-12-02T02:29:45+08:00",
+  "as_of": "2026-05-14T06:34:00+08:00",
+  "lead_days": 3,
+  "silence_hours": 48,
+  "counts": {
+    "deadline": 57,
+    "incomplete": 3,
+    "silent": 0,
+    "low_rate": 14
+  },
+  "suppressed_alerts": 168,
+  "alerts": [
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "何欢",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "何欢",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "何欢",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "冯凯",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "冯凯",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3C",
+      "student": "冯凯",
+      "severity": "high",
+      "due_date": "2026-05-12",
+      "days_left": -3,
+      "detail": "C3C 距截止 -3 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "刘衡慧",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "刘衡慧",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "刘衡慧",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "吴迪",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "吴迪",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "吴迪",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "周舟",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "周舟",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "周舟",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "唐棠",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "唐棠",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "唐棠",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "孙悦",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "孙悦",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "孙悦",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "张三",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "张三",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "张三",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "徐宁",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "徐宁",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "徐宁",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "incomplete",
+      "challenge": "C2",
+      "student": "李四",
+      "severity": "medium",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 已交但缺：C2_.tex、C2_.md"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "李四",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "李四",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "林晓",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "林晓",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "林晓",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "王五",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "王五",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "王五",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "罗一",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "罗一",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "罗一",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "胡可",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "胡可",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "胡可",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "谢然",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "谢然",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "incomplete",
+      "challenge": "C2A",
+      "student": "谢然",
+      "severity": "medium",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 已交但缺：C9"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "赵艺涵",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "赵艺涵",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "赵艺涵",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "郑楠",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "郑楠",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "郑楠",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "陈晨",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "陈晨",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "陈晨",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2",
+      "student": "马睿",
+      "severity": "high",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 距截止 -7 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "马睿",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "马睿",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "incomplete",
+      "challenge": "C2",
+      "student": "高远",
+      "severity": "medium",
+      "due_date": "2026-05-08",
+      "days_left": -7,
+      "detail": "C2 已交但缺：C2_.tex、C2_.md"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C3",
+      "student": "高远",
+      "severity": "high",
+      "due_date": "2026-05-09",
+      "days_left": -6,
+      "detail": "C3 距截止 -6 天仍未提交"
+    },
+    {
+      "type": "deadline",
+      "challenge": "C2A",
+      "student": "高远",
+      "severity": "high",
+      "due_date": "2026-05-10",
+      "days_left": -5,
+      "detail": "C2A 距截止 -5 天仍未提交"
+    },
+    {
+      "type": "low_rate",
+      "challenge": "C1",
+      "severity": "high",
+      "rate": 0.05,
+      "submitted": 1,
+      "total": 20,
+      "detail": "C1 提交率 1/20，低于 30%，先检查任务描述是否清楚"
+    },
+    {
+      "type": "low_rate",
+      "challenge": "C2",
+      "severity": "high",
+      "rate": 0.1,
+      "submitted": 2,
+      "total": 20,
+      "detail": "C2 提交率 2/20，低于 30%，先检查任务描述是否清楚"
+    },
+    {
+      "type": "low_rate",
+      "challenge": "C2A",
+      "severity": "high",
+      "rate": 0.05,
+      "submitted": 1,
+      "total": 20,
+      "detail": "C2A 提交率 1/20，低于 30%，先检查任务描述是否清楚"
+    },
+    {
+      "type": "low_rate",
+      "challenge": "C3",
+      "severity": "high",
+      "rate": 0.05,
+      "submitted": 1,
+      "total": 20,
+      "detail": "C3 提交率 1/20，低于 30%，先检查任务描述是否清楚"
+    },
+    {
+      "type": "low_rate",
+      "challenge": "C3C",
+      "severity": "high",
+      "rate": 0.05,
+      "submitted": 1,
+      "total": 20,
+      "detail": "C3C 提交率 1/20，低于 30%，先检查任务描述是否清楚"
+    },
+    {
+      "type": "low_rate",
+      "challenge": "C4",
+      "severity": "high",
+      "rate": 0.05,
+      "submitted": 1,
+      "total": 20,
+      "detail": "C4 提交率 1/20，低于 30%，先检查任务描述是否清楚"
+    },
+    {
+      "type": "low_rate",
+      "challenge": "C4A",
+      "severity": "high",
+      "rate": 0.05,
+      "submitted": 1,
+      "total": 20,
+      "detail": "C4A 提交率 1/20，低于 30%，先检查任务描述是否清楚"
+    },
+    {
+      "type": "low_rate",
+      "challenge": "C4C",
+      "severity": "high",
+      "rate": 0.05,
+      "submitted": 1,
+      "total": 20,
+      "detail": "C4C 提交率 1/20，低于 30%，先检查任务描述是否清楚"
+    },
+    {
+      "type": "low_rate",
+      "challenge": "C5",
+      "severity": "high",
+      "rate": 0.05,
+      "submitted": 1,
+      "total": 20,
+      "detail": "C5 提交率 1/20，低于 30%，先检查任务描述是否清楚"
+    },
+    {
+      "type": "low_rate",
+      "challenge": "C5A",
+      "severity": "high",
+      "rate": 0.1,
+      "submitted": 2,
+      "total": 20,
+      "detail": "C5A 提交率 2/20，低于 30%，先检查任务描述是否清楚"
+    },
+    {
+      "type": "low_rate",
+      "challenge": "C6",
+      "severity": "high",
+      "rate": 0.1,
+      "submitted": 2,
+      "total": 20,
+      "detail": "C6 提交率 2/20，低于 30%，先检查任务描述是否清楚"
+    },
+    {
+      "type": "low_rate",
+      "challenge": "C6A",
+      "severity": "high",
+      "rate": 0.05,
+      "submitted": 1,
+      "total": 20,
+      "detail": "C6A 提交率 1/20，低于 30%，先检查任务描述是否清楚"
+    },
+    {
+      "type": "low_rate",
+      "challenge": "C7",
+      "severity": "high",
+      "rate": 0.1,
+      "submitted": 2,
+      "total": 20,
+      "detail": "C7 提交率 2/20，低于 30%，先检查任务描述是否清楚"
+    },
+    {
+      "type": "low_rate",
+      "challenge": "C8",
+      "severity": "high",
+      "rate": 0.15,
+      "submitted": 3,
+      "total": 20,
+      "detail": "C8 提交率 3/20，低于 30%，先检查任务描述是否清楚"
+    }
+  ],
+  "nudges": [
+    {
+      "student": "何欢",
+      "text": "何欢 同学，以下挑战还没收到你的提交：C2, C2A, C3。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "冯凯",
+      "text": "冯凯 同学，以下挑战还没收到你的提交：C2, C2A, C3C。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "刘衡慧",
+      "text": "刘衡慧 同学，以下挑战还没收到你的提交：C2, C2A, C3。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "吴迪",
+      "text": "吴迪 同学，以下挑战还没收到你的提交：C2, C2A, C3。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "周舟",
+      "text": "周舟 同学，以下挑战还没收到你的提交：C2, C2A, C3。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "唐棠",
+      "text": "唐棠 同学，以下挑战还没收到你的提交：C2, C2A, C3。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "孙悦",
+      "text": "孙悦 同学，以下挑战还没收到你的提交：C2, C2A, C3。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "张三",
+      "text": "张三 同学，以下挑战还没收到你的提交：C2, C2A, C3。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "徐宁",
+      "text": "徐宁 同学，以下挑战还没收到你的提交：C2, C2A, C3。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "李四",
+      "text": "李四 同学，以下挑战还没收到你的提交：C2A, C3；C2 的资料还缺件。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "林晓",
+      "text": "林晓 同学，以下挑战还没收到你的提交：C2, C2A, C3。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "王五",
+      "text": "王五 同学，以下挑战还没收到你的提交：C2, C2A, C3。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "罗一",
+      "text": "罗一 同学，以下挑战还没收到你的提交：C2, C2A, C3。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "胡可",
+      "text": "胡可 同学，以下挑战还没收到你的提交：C2, C2A, C3。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "谢然",
+      "text": "谢然 同学，以下挑战还没收到你的提交：C2, C3；C2A 的资料还缺件。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "赵艺涵",
+      "text": "赵艺涵 同学，以下挑战还没收到你的提交：C2, C2A, C3。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "郑楠",
+      "text": "郑楠 同学，以下挑战还没收到你的提交：C2, C2A, C3。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "陈晨",
+      "text": "陈晨 同学，以下挑战还没收到你的提交：C2, C2A, C3。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "马睿",
+      "text": "马睿 同学，以下挑战还没收到你的提交：C2, C2A, C3。发个最小可交版本也比我这边空着强。"
+    },
+    {
+      "student": "高远",
+      "text": "高远 同学，以下挑战还没收到你的提交：C2A, C3；C2 的资料还缺件。发个最小可交版本也比我这边空着强。"
+    }
+  ]
+}

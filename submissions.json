@@ -1,0 +1,684 @@
+{
+  "generated_at": "2026-12-02T02:29:44+08:00",
+  "as_of": "2026-05-14T06:34:00+08:00",
+  "group": "AI+X 实验班 Elite20｜2026 春季班",
+  "students": [
+    "刘衡慧",
+    "赵艺涵",
+    "张三",
+    "李四",
+    "王五",
+    "陈晨",
+    "林晓",
+    "周舟",
+    "吴迪",
+    "郑楠",
+    "孙悦",
+    "马睿",
+    "胡可",
+    "高远",
+    "徐宁",
+    "何欢",
+    "罗一",
+    "谢然",
+    "唐棠",
+    "冯凯"
+  ],
+  "challenges": [
+    "C1",
+    "C2",
+    "C2A",
+    "C3",
+    "C3C",
+    "C4",
+    "C4A",
+    "C4C",
+    "C5",
+    "C5A",
+    "C6",
+    "C6A",
+    "C7",
+    "C8"
+  ],
+  "matrix": {
+    "刘衡慧": {
+      "C8": {
+        "student": "刘衡慧",
+        "challenge": "C8",
+        "files": [
+          {
+            "name": "刘衡慧_C8_proposal.md",
+            "path": "attachments/刘衡慧_C8_proposal.md",
+            "declared_at": "2026-05-12T10:34:00+08:00",
+            "msg_id": "m00070"
+          },
+          {
+            "name": "刘衡慧_C8_demo.zip",
+            "path": "attachments/刘衡慧_C8_demo.zip",
+            "declared_at": "2026-05-12T10:38:00+08:00",
+            "msg_id": "m00071"
+          },
+          {
+            "name": "刘衡慧_C8_AI日志.md",
+            "path": "attachments/刘衡慧_C8_AI日志.md",
+            "declared_at": "2026-05-12T11:11:00+08:00",
+            "msg_id": "m00072"
+          },
+          {
+            "name": "刘衡慧_C8_拿来说明.md",
+            "path": "attachments/刘衡慧_C8_拿来说明.md",
+            "declared_at": "2026-05-12T11:20:00+08:00",
+            "msg_id": "m00073"
+          },
+          {
+            "name": "刘衡慧_C8_AAR_W2.md",
+            "path": "attachments/刘衡慧_C8_AAR_W2.md",
+            "declared_at": "2026-05-12T11:52:00+08:00",
+            "msg_id": "m00074"
+          }
+        ],
+        "timestamp": "2026-05-12T10:34:00+08:00",
+        "status": "accepted",
+        "missing": [],
+        "completeness": 1.0,
+        "required": [
+          "C8_proposal.md",
+          "C8_demo",
+          "C8_AI日志.md",
+          "C8_拿来说明.md",
+          "C8_AAR"
+        ]
+      }
+    },
+    "赵艺涵": {
+      "C8": {
+        "student": "赵艺涵",
+        "challenge": "C8",
+        "files": [
+          {
+            "name": "赵艺涵_C8_proposal.md",
+            "path": "attachments/赵艺涵_C8_proposal.md",
+            "declared_at": "2026-05-12T12:19:00+08:00",
+            "msg_id": "m00075"
+          }
+        ],
+        "timestamp": "2026-05-12T12:19:00+08:00",
+        "status": "needs_revision",
+        "missing": [
+          "C8_demo",
+          "C8_AI日志.md",
+          "C8_拿来说明.md",
+          "C8_AAR"
+        ],
+        "completeness": 0.2,
+        "required": [
+          "C8_proposal.md",
+          "C8_demo",
+          "C8_AI日志.md",
+          "C8_拿来说明.md",
+          "C8_AAR"
+        ]
+      },
+      "C5A": {
+        "student": "赵艺涵",
+        "challenge": "C5A",
+        "files": [
+          {
+            "name": "赵艺涵_C5A_GitHub入门笔记.md",
+            "path": "attachments/赵艺涵_C5A_GitHub入门笔记.md",
+            "declared_at": "2026-05-12T13:28:00+08:00",
+            "msg_id": "m00078"
+          }
+        ],
+        "timestamp": "2026-05-12T13:28:00+08:00",
+        "status": "accepted",
+        "missing": [],
+        "completeness": 1.0,
+        "required": [
+          "C5A"
+        ]
+      }
+    },
+    "张三": {
+      "C5A": {
+        "student": "张三",
+        "challenge": "C5A",
+        "files": [
+          {
+            "name": "张三_C5A_仓库理解.md",
+            "path": "attachments/张三_C5A_仓库理解.md",
+            "declared_at": "2026-05-12T13:57:00+08:00",
+            "msg_id": "m00079"
+          }
+        ],
+        "timestamp": "2026-05-12T13:57:00+08:00",
+        "status": "accepted",
+        "missing": [],
+        "completeness": 1.0,
+        "required": [
+          "C5A"
+        ]
+      }
+    },
+    "李四": {
+      "C2": {
+        "student": "李四",
+        "challenge": "C2",
+        "files": [
+          {
+            "name": "李四_C2_AI4Math论文.pdf",
+            "path": "attachments/李四_C2_AI4Math论文.pdf",
+            "declared_at": "2026-05-12T14:29:00+08:00",
+            "msg_id": "m00080"
+          }
+        ],
+        "timestamp": "2026-05-12T14:29:00+08:00",
+        "status": "needs_revision",
+        "missing": [
+          "C2_.tex",
+          "C2_.md"
+        ],
+        "completeness": 0.33,
+        "required": [
+          "C2_.pdf",
+          "C2_.tex",
+          "C2_.md"
+        ]
+      }
+    },
+    "王五": {
+      "C4": {
+        "student": "王五",
+        "challenge": "C4",
+        "files": [
+          {
+            "name": "王五_C4_skill分享.md",
+            "path": "attachments/王五_C4_skill分享.md",
+            "declared_at": "2026-05-12T15:11:00+08:00",
+            "msg_id": "m00081"
+          }
+        ],
+        "timestamp": "2026-05-12T15:11:00+08:00",
+        "status": "needs_revision",
+        "missing": [
+          ".skill"
+        ],
+        "completeness": 0.5,
+        "required": [
+          "C4",
+          ".skill"
+        ]
+      }
+    },
+    "陈晨": {
+      "C8": {
+        "student": "陈晨",
+        "challenge": "C8",
+        "files": [
+          {
+            "name": "陈晨_C8_proposal.md",
+            "path": "attachments/陈晨_C8_proposal.md",
+            "declared_at": "2026-05-12T13:03:00+08:00",
+            "msg_id": "m00076"
+          },
+          {
+            "name": "陈晨_C8_demo.zip",
+            "path": "attachments/陈晨_C8_demo.zip",
+            "declared_at": "2026-05-12T13:10:00+08:00",
+            "msg_id": "m00077"
+          }
+        ],
+        "timestamp": "2026-05-12T13:03:00+08:00",
+        "status": "needs_revision",
+        "missing": [
+          "C8_AI日志.md",
+          "C8_拿来说明.md",
+          "C8_AAR"
+        ],
+        "completeness": 0.4,
+        "required": [
+          "C8_proposal.md",
+          "C8_demo",
+          "C8_AI日志.md",
+          "C8_拿来说明.md",
+          "C8_AAR"
+        ]
+      }
+    },
+    "林晓": {
+      "C4A": {
+        "student": "林晓",
+        "challenge": "C4A",
+        "files": [
+          {
+            "name": "林晓_C4A_评审报告.md",
+            "path": "attachments/林晓_C4A_评审报告.md",
+            "declared_at": "2026-05-12T15:40:00+08:00",
+            "msg_id": "m00082"
+          }
+        ],
+        "timestamp": "2026-05-12T15:40:00+08:00",
+        "status": "accepted",
+        "missing": [],
+        "completeness": 1.0,
+        "required": [
+          "C4A"
+        ]
+      }
+    },
+    "周舟": {
+      "C6": {
+        "student": "周舟",
+        "challenge": "C6",
+        "files": [
+          {
+            "name": "周舟_C6_源码.zip",
+            "path": "attachments/周舟_C6_源码.zip",
+            "declared_at": "2026-05-12T15:49:00+08:00",
+            "msg_id": "m00083"
+          },
+          {
+            "name": "周舟_C6_应用链接.md",
+            "path": "attachments/周舟_C6_应用链接.md",
+            "declared_at": "2026-05-12T16:10:00+08:00",
+            "msg_id": "m00084"
+          }
+        ],
+        "timestamp": "2026-05-12T15:49:00+08:00",
+        "status": "accepted",
+        "missing": [],
+        "completeness": 1.0,
+        "required": [
+          "C6"
+        ]
+      }
+    },
+    "郑楠": {
+      "C4C": {
+        "student": "郑楠",
+        "challenge": "C4C",
+        "files": [
+          {
+            "name": "郑楠_C4C_作业解答.pdf",
+            "path": "attachments/郑楠_C4C_作业解答.pdf",
+            "declared_at": "2026-05-12T17:25:00+08:00",
+            "msg_id": "m00088"
+          }
+        ],
+        "timestamp": "2026-05-12T17:25:00+08:00",
+        "status": "accepted",
+        "missing": [],
+        "completeness": 1.0,
+        "required": [
+          "C4C"
+        ]
+      }
+    },
+    "孙悦": {
+      "C3C": {
+        "student": "孙悦",
+        "challenge": "C3C",
+        "files": [
+          {
+            "name": "孙悦_C3C_协作方案.md",
+            "path": "attachments/孙悦_C3C_协作方案.md",
+            "declared_at": "2026-05-12T16:42:00+08:00",
+            "msg_id": "m00086"
+          }
+        ],
+        "timestamp": "2026-05-12T16:42:00+08:00",
+        "status": "accepted",
+        "missing": [],
+        "completeness": 1.0,
+        "required": [
+          "C3C"
+        ]
+      },
+      "C7": {
+        "student": "孙悦",
+        "challenge": "C7",
+        "files": [
+          {
+            "name": "孙悦_C7_传播数据.csv",
+            "path": "attachments/孙悦_C7_传播数据.csv",
+            "declared_at": "2026-05-14T06:34:00+08:00",
+            "msg_id": "m00163"
+          }
+        ],
+        "timestamp": "2026-05-14T06:34:00+08:00",
+        "status": "accepted",
+        "missing": [],
+        "completeness": 1.0,
+        "required": [
+          "C7"
+        ]
+      }
+    },
+    "马睿": {
+      "C6": {
+        "student": "马睿",
+        "challenge": "C6",
+        "files": [
+          {
+            "name": "马睿_C6_应用截图.png",
+            "path": "attachments/马睿_C6_应用截图.png",
+            "declared_at": "2026-05-14T04:39:00+08:00",
+            "msg_id": "m00158"
+          }
+        ],
+        "timestamp": "2026-05-14T04:39:00+08:00",
+        "status": "accepted",
+        "missing": [],
+        "completeness": 1.0,
+        "required": [
+          "C6"
+        ]
+      }
+    },
+    "胡可": {
+      "C7": {
+        "student": "胡可",
+        "challenge": "C7",
+        "files": [
+          {
+            "name": "胡可_C7_文章链接.md",
+            "path": "attachments/胡可_C7_文章链接.md",
+            "declared_at": "2026-05-12T16:54:00+08:00",
+            "msg_id": "m00087"
+          }
+        ],
+        "timestamp": "2026-05-12T16:54:00+08:00",
+        "status": "accepted",
+        "missing": [],
+        "completeness": 1.0,
+        "required": [
+          "C7"
+        ]
+      }
+    },
+    "高远": {
+      "C2": {
+        "student": "高远",
+        "challenge": "C2",
+        "files": [
+          {
+            "name": "高远_C2_论文.pdf",
+            "path": "attachments/高远_C2_论文.pdf",
+            "declared_at": "2026-05-12T16:14:00+08:00",
+            "msg_id": "m00085"
+          }
+        ],
+        "timestamp": "2026-05-12T16:14:00+08:00",
+        "status": "needs_revision",
+        "missing": [
+          "C2_.tex",
+          "C2_.md"
+        ],
+        "completeness": 0.33,
+        "required": [
+          "C2_.pdf",
+          "C2_.tex",
+          "C2_.md"
+        ]
+      }
+    },
+    "徐宁": {
+      "C5": {
+        "student": "徐宁",
+        "challenge": "C5",
+        "files": [
+          {
+            "name": "徐宁_C5_repo链接.md",
+            "path": "attachments/徐宁_C5_repo链接.md",
+            "declared_at": "2026-05-14T04:44:00+08:00",
+            "msg_id": "m00159"
+          }
+        ],
+        "timestamp": "2026-05-14T04:44:00+08:00",
+        "status": "accepted",
+        "missing": [],
+        "completeness": 1.0,
+        "required": [
+          "C5"
+        ]
+      }
+    },
+    "罗一": {
+      "C6A": {
+        "student": "罗一",
+        "challenge": "C6A",
+        "files": [
+          {
+            "name": "罗一_C6A_仪表盘链接.md",
+            "path": "attachments/罗一_C6A_仪表盘链接.md",
+            "declared_at": "2026-05-14T05:00:00+08:00",
+            "msg_id": "m00160"
+          }
+        ],
+        "timestamp": "2026-05-14T05:00:00+08:00",
+        "status": "accepted",
+        "missing": [],
+        "completeness": 1.0,
+        "required": [
+          "C6A"
+        ]
+      }
+    },
+    "谢然": {
+      "C2A": {
+        "student": "谢然",
+        "challenge": "C2A",
+        "files": [
+          {
+            "name": "谢然_C2A_proposal.md",
+            "path": "attachments/谢然_C2A_proposal.md",
+            "declared_at": "2026-05-12T17:36:00+08:00",
+            "msg_id": "m00089"
+          }
+        ],
+        "timestamp": "2026-05-12T17:36:00+08:00",
+        "status": "needs_revision",
+        "missing": [
+          "C9"
+        ],
+        "completeness": 0.5,
+        "required": [
+          "C2A",
+          "C9"
+        ]
+      }
+    },
+    "唐棠": {
+      "C1": {
+        "student": "唐棠",
+        "challenge": "C1",
+        "files": [
+          {
+            "name": "唐棠_C1_课程中文包.zip",
+            "path": "attachments/唐棠_C1_课程中文包.zip",
+            "declared_at": "2026-05-14T05:39:00+08:00",
+            "msg_id": "m00161"
+          }
+        ],
+        "timestamp": "2026-05-14T05:39:00+08:00",
+        "status": "needs_revision",
+        "missing": [
+          "C1_.md",
+          "C1_.pdf"
+        ],
+        "completeness": 0.33,
+        "required": [
+          "C1_.md",
+          "C1_.pdf",
+          "C1_.zip"
+        ]
+      }
+    },
+    "冯凯": {
+      "C3": {
+        "student": "冯凯",
+        "challenge": "C3",
+        "files": [
+          {
+            "name": "冯凯_C3_参与记录.md",
+            "path": "attachments/冯凯_C3_参与记录.md",
+            "declared_at": "2026-05-14T06:24:00+08:00",
+            "msg_id": "m00162"
+          }
+        ],
+        "timestamp": "2026-05-14T06:24:00+08:00",
+        "status": "accepted",
+        "missing": [],
+        "completeness": 1.0,
+        "required": [
+          "C3"
+        ]
+      }
+    }
+  },
+  "missing": [
+    {
+      "student": "赵艺涵",
+      "challenge": "C8",
+      "missing": [
+        "C8_demo",
+        "C8_AI日志.md",
+        "C8_拿来说明.md",
+        "C8_AAR"
+      ],
+      "due_date": "2026-06-17"
+    },
+    {
+      "student": "李四",
+      "challenge": "C2",
+      "missing": [
+        "C2_.tex",
+        "C2_.md"
+      ],
+      "due_date": "2026-05-08"
+    },
+    {
+      "student": "王五",
+      "challenge": "C4",
+      "missing": [
+        ".skill"
+      ],
+      "due_date": "2026-05-12"
+    },
+    {
+      "student": "陈晨",
+      "challenge": "C8",
+      "missing": [
+        "C8_AI日志.md",
+        "C8_拿来说明.md",
+        "C8_AAR"
+      ],
+      "due_date": "2026-06-17"
+    },
+    {
+      "student": "高远",
+      "challenge": "C2",
+      "missing": [
+        "C2_.tex",
+        "C2_.md"
+      ],
+      "due_date": "2026-05-08"
+    },
+    {
+      "student": "谢然",
+      "challenge": "C2A",
+      "missing": [
+        "C9"
+      ],
+      "due_date": "2026-05-10"
+    },
+    {
+      "student": "唐棠",
+      "challenge": "C1",
+      "missing": [
+        "C1_.md",
+        "C1_.pdf"
+      ],
+      "due_date": "2026-05-03"
+    }
+  ],
+  "alerts": [],
+  "stats": {
+    "pairs_submitted": 20,
+    "pairs_possible": 280,
+    "coverage": 0.071,
+    "students_active": 18,
+    "by_challenge": {
+      "C1": {
+        "due_date": "2026-05-03",
+        "submitted": 1,
+        "complete": 0
+      },
+      "C2": {
+        "due_date": "2026-05-08",
+        "submitted": 2,
+        "complete": 0
+      },
+      "C2A": {
+        "due_date": "2026-05-10",
+        "submitted": 1,
+        "complete": 0
+      },
+      "C3": {
+        "due_date": "2026-05-09",
+        "submitted": 1,
+        "complete": 1
+      },
+      "C3C": {
+        "due_date": "2026-05-12",
+        "submitted": 1,
+        "complete": 1
+      },
+      "C4": {
+        "due_date": "2026-05-12",
+        "submitted": 1,
+        "complete": 0
+      },
+      "C4A": {
+        "due_date": "2026-05-14",
+        "submitted": 1,
+        "complete": 1
+      },
+      "C4C": {
+        "due_date": "2026-05-14",
+        "submitted": 1,
+        "complete": 1
+      },
+      "C5": {
+        "due_date": "2026-05-15",
+        "submitted": 1,
+        "complete": 1
+      },
+      "C5A": {
+        "due_date": "2026-05-15",
+        "submitted": 2,
+        "complete": 2
+      },
+      "C6": {
+        "due_date": "2026-05-16",
+        "submitted": 2,
+        "complete": 2
+      },
+      "C6A": {
+        "due_date": "2026-05-16",
+        "submitted": 1,
+        "complete": 1
+      },
+      "C7": {
+        "due_date": "2026-05-17",
+        "submitted": 2,
+        "complete": 2
+      },
+      "C8": {
+        "due_date": "2026-06-17",
+        "submitted": 3,
+        "complete": 1
+      }
+    }
+  }
+}

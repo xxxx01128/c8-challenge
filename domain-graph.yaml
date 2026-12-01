@@ -1,0 +1,59 @@
+# 班级管理领域模型（Property Graph）
+# 先有模型，再有代码。节点 / 边 / 属性在这里定死，graph_store.py 按此实现。
+
+nodes:
+  Student:
+    properties:
+      name: string
+      wechat_id: string          # 群内昵称/ID 的映射键
+      major: string
+      enrollment_date: date
+      skill_tags: [string]       # 从提问主题推断，不用于评价人
+  Challenge:
+    properties:
+      id: string                 # C1, C2A, C3C, C4A...
+      name_cn: string
+      name_en: string
+      due_date: date?
+      level: [Bronze, Silver, Gold, Platinum]
+  Submission:
+    properties:
+      student: string
+      challenge: string
+      timestamp: datetime
+      files: [{name, path, msg_id}]
+      status: [received, reviewing, accepted, needs_revision]
+      completeness: float        # 命中 file_patterns 的比例
+  Message:
+    properties:
+      timestamp: datetime
+      content: string            # 截断到 120 字，避免图里塞整段聊天
+      type: [text, image, file, voice, link, system]
+      intent: [submission, question, answer, discussion, announcement, resource, social]
+      sender: string
+  QAPair:
+    properties:
+      question: string
+      answer: string
+      topic_tags: [string]
+      quality_score: float       # 0-1，只做粗筛
+      challenge_ref: string?
+  Report:
+    properties:
+      type: [weekly, monthly, challenge_summary]
+      generated_at: datetime
+      data_snapshot: json        # 与 weekly_report.md 对应的数字
+
+edges:
+  SENT:          Student -> Message        # 谁发了什么
+  TAGGED_WITH:   Message -> Challenge      # 消息属于哪个挑战的讨论
+  SUBMITTED:     Student -> Submission     # 谁交了
+  OF:            Submission -> Challenge   # 交的是哪个挑战
+  ASKED:         Student -> QAPair         # 谁问了
+  ANSWERED:      Student -> QAPair         # 谁答了
+  MENTORED:      Student -> Student        # 谁帮了谁（由回答关系推导）
+  PROGRESSED_TO: Student -> Challenge      # 当前进度（保留，v2 接入等级后启用）
+
+# 存储：SQLite 两张表（nodes / edges）+ JSON 属性，见 graph_store.py
+# 为什么不直接上 Neo4j：20 人 × 14 挑战 ≈ 240 节点 / 370 边，SQLite 毫秒级；
+# 真要换 Neo4j，只需要替换 graph_store.py 的 CRUD 实现，查询函数签名不变。

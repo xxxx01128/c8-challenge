@@ -1,0 +1,83 @@
+{
+  "generated_at": "2026-12-02T02:29:45+08:00",
+  "range": {
+    "start": "2026-05-07T06:34:00+08:00",
+    "end": "2026-05-14T06:34:00+08:00",
+    "days": 7
+  },
+  "messages": 163,
+  "active_students": 23,
+  "intents": {
+    "question": 23,
+    "answer": 25,
+    "discussion": 40,
+    "announcement": 10,
+    "resource": 17,
+    "social": 22,
+    "submission": 26
+  },
+  "submission_pairs": 20,
+  "complete_pairs": 13,
+  "qa_total": 23,
+  "qa_high_quality": 8,
+  "unanswered": 0,
+  "top_active": [
+    [
+      "王五",
+      14
+    ],
+    [
+      "孙悦",
+      11
+    ],
+    [
+      "李四",
+      10
+    ],
+    [
+      "周舟",
+      10
+    ],
+    [
+      "吴迪",
+      9
+    ],
+    [
+      "胡可",
+      9
+    ],
+    [
+      "林晓",
+      9
+    ],
+    [
+      "刘衡慧",
+      9
+    ],
+    [
+      "何欢",
+      9
+    ],
+    [
+      "唐棠",
+      8
+    ]
+  ],
+  "submission_rate_by_challenge": {
+    "C1": 1,
+    "C2": 2,
+    "C2A": 1,
+    "C3": 1,
+    "C3C": 1,
+    "C4": 1,
+    "C4A": 1,
+    "C4C": 1,
+    "C5": 1,
+    "C5A": 2,
+    "C6": 2,
+    "C6A": 1,
+    "C7": 2,
+    "C8": 3
+  },
+  "silent_students": []
+}

@@ -1,0 +1,90 @@
+{
+  "generated_at": "2026-12-02T02:29:45+08:00",
+  "db": "out/class_graph.db",
+  "stats": {
+    "nodes": {
+      "Challenge": 14,
+      "Message": 163,
+      "QAPair": 23,
+      "Student": 20,
+      "Submission": 20
+    },
+    "edges": {
+      "ANSWERED": 23,
+      "ASKED": 23,
+      "MENTORED": 23,
+      "OF": 20,
+      "SENT": 153,
+      "SUBMITTED": 20,
+      "TAGGED_WITH": 108
+    }
+  },
+  "submission_rates": {
+    "C1": 1,
+    "C2": 2,
+    "C2A": 1,
+    "C3": 1,
+    "C3C": 1,
+    "C4": 1,
+    "C4A": 1,
+    "C4C": 1,
+    "C5": 1,
+    "C5A": 2,
+    "C6": 2,
+    "C6A": 1,
+    "C7": 2,
+    "C8": 3
+  },
+  "mentors": [
+    {
+      "from": "王五",
+      "to": "胡可",
+      "count": 2
+    },
+    {
+      "from": "胡可",
+      "to": "王五",
+      "count": 2
+    },
+    {
+      "from": "刘衡慧",
+      "to": "孙悦",
+      "count": 1
+    },
+    {
+      "from": "赵艺涵",
+      "to": "罗一",
+      "count": 1
+    },
+    {
+      "from": "张三",
+      "to": "罗一",
+      "count": 1
+    },
+    {
+      "from": "李四",
+      "to": "高远",
+      "count": 1
+    },
+    {
+      "from": "李四",
+      "to": "陈晨",
+      "count": 1
+    },
+    {
+      "from": "李四",
+      "to": "吴迪",
+      "count": 1
+    },
+    {
+      "from": "李四",
+      "to": "周舟",
+      "count": 1
+    },
+    {
+      "from": "王五",
+      "to": "林晓",
+      "count": 1
+    }
+  ]
+}

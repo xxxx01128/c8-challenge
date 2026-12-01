@@ -1,0 +1,57 @@
+test_every_message_matches_schema (test_bridge.TestBridge.test_every_message_matches_schema) ... ok
+test_guess_type_from_media_ref (test_bridge.TestBridge.test_guess_type_from_media_ref) ... ok
+test_normalize_rejects_rows_without_sender (test_bridge.TestBridge.test_normalize_rejects_rows_without_sender) ... ok
+test_output_has_at_least_100_messages (test_bridge.TestBridge.test_output_has_at_least_100_messages) ... ok
+test_teacher_flag_from_config (test_bridge.TestBridge.test_teacher_flag_from_config) ... ok
+test_time_filter_is_inclusive (test_bridge.TestBridge.test_time_filter_is_inclusive) ... ok
+test_types_are_distinguished (test_bridge.TestBridge.test_types_are_distinguished) ... ok
+test_all_seven_labels_produced (test_classifier.TestClassifier.test_all_seven_labels_produced) ... ok
+test_answer_is_linked_to_question (test_classifier.TestClassifier.test_answer_is_linked_to_question) ... ok
+test_confidence_in_range (test_classifier.TestClassifier.test_confidence_in_range) ... ok
+test_hard_testset_accuracy_above_70_percent (test_classifier.TestClassifier.test_hard_testset_accuracy_above_70_percent)
+验收标准：标注集准确率 > 70%。这里用的是独立手写的 53 条难例，不是训练模板。 ... ok
+test_llm_without_config_raises_instead_of_guessing (test_classifier.TestClassifier.test_llm_without_config_raises_instead_of_guessing) ... ok
+test_submission_messages_point_to_a_challenge (test_classifier.TestClassifier.test_submission_messages_point_to_a_challenge) ... ok
+test_every_challenge_has_keywords_and_patterns (test_config.TestConfigConsistency.test_every_challenge_has_keywords_and_patterns) ... ok
+test_group_has_20_students_and_2_teachers (test_config.TestConfigConsistency.test_group_has_20_students_and_2_teachers) ... ok
+test_hard_testset_labels_are_valid (test_config.TestConfigConsistency.test_hard_testset_labels_are_valid) ... ok
+test_raw_sample_has_no_label_leakage (test_config.TestConfigConsistency.test_raw_sample_has_no_label_leakage)
+原始数据里不能带 gold 字段，否则分类器等于开卷考试。 ... ok
+test_yaml_view_matches_json_source (test_config.TestConfigConsistency.test_yaml_view_matches_json_source)
+challenges.yaml 是给人看的视图，必须和 json 的挑战数量一致。 ... ok
+test_activity_and_profile (test_graph.TestGraph.test_activity_and_profile) ... ok
+test_has_20_students_and_all_challenges (test_graph.TestGraph.test_has_20_students_and_all_challenges) ... ok
+test_mentor_pairs_exclude_self (test_graph.TestGraph.test_mentor_pairs_exclude_self) ... ok
+test_missing_query (test_graph.TestGraph.test_missing_query) ... ok
+test_node_crud (test_graph.TestGraph.test_node_crud) ... ok
+test_qa_by_tag (test_graph.TestGraph.test_qa_by_tag) ... ok
+test_stats_counts_are_consistent (test_graph.TestGraph.test_stats_counts_are_consistent) ... ok
+test_student_submissions_query (test_graph.TestGraph.test_student_submissions_query) ... ok
+test_fallback_returns_search (test_query.TestQueryEngine.test_fallback_returns_search) ... ok
+test_type_1_student_submissions (test_query.TestQueryEngine.test_type_1_student_submissions) ... ok
+test_type_2_challenge_missing (test_query.TestQueryEngine.test_type_2_challenge_missing) ... ok
+test_type_3_activity (test_query.TestQueryEngine.test_type_3_activity) ... ok
+test_type_4_faq (test_query.TestQueryEngine.test_type_4_faq) ... ok
+test_type_5_profile (test_query.TestQueryEngine.test_type_5_profile) ... ok
+test_type_6_submission_rate (test_query.TestQueryEngine.test_type_6_submission_rate) ... ok
+test_type_7_mentor (test_query.TestQueryEngine.test_type_7_mentor) ... ok
+test_type_8_incomplete (test_query.TestQueryEngine.test_type_8_incomplete) ... ok
+test_c1_does_not_match_c10 (test_submission.TestChallengeLinker.test_c1_does_not_match_c10) ... ok
+test_links_more_than_half_of_messages (test_submission.TestChallengeLinker.test_links_more_than_half_of_messages) ... ok
+test_answer_is_not_from_asker (test_submission.TestQAExtractor.test_answer_is_not_from_asker) ... ok
+test_direct_replies_are_used_first (test_submission.TestQAExtractor.test_direct_replies_are_used_first) ... ok
+test_extracts_at_least_ten_pairs (test_submission.TestQAExtractor.test_extracts_at_least_ten_pairs) ... ok
+test_pairs_have_question_answer_and_score (test_submission.TestQAExtractor.test_pairs_have_question_answer_and_score) ... ok
+test_complete_c8_submission_is_accepted (test_submission.TestSubmissionDetector.test_complete_c8_submission_is_accepted) ... ok
+test_detects_at_least_five_submissions (test_submission.TestSubmissionDetector.test_detects_at_least_five_submissions) ... ok
+test_files_are_grouped_not_duplicated (test_submission.TestSubmissionDetector.test_files_are_grouped_not_duplicated) ... ok
+test_matrix_keys_are_real_students (test_submission.TestSubmissionDetector.test_matrix_keys_are_real_students) ... ok
+test_partial_c8_submission_is_flagged (test_submission.TestSubmissionDetector.test_partial_c8_submission_is_flagged) ... ok
+test_unrelated_file_message_is_not_a_submission (test_submission.TestSubmissionDetector.test_unrelated_file_message_is_not_a_submission) ... ok
+test_second_run_only_processes_new_messages (test_watcher.TestWatcher.test_second_run_only_processes_new_messages) ... ok
+test_state_file_is_written (test_watcher.TestWatcher.test_state_file_is_written) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 1.120s
+
+OK

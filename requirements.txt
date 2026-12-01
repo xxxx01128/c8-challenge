@@ -1,0 +1,3 @@
+# 运行时不需要任何第三方包；这一行是给「看到 requirements.txt 才安心」的人看的。
+# 只有可选功能需要额外安装，见注释：
+# pysqlcipher3     # 仅 --source sqlcipher 需要

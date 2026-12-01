@@ -1,0 +1,33 @@
+
+=== bridge ===
+[bridge] 输入 163 条 → 输出 163 条 → out/messages.jsonl
+[bridge] 消息类型分布：{'text': 117, 'link': 14, 'file': 29, 'image': 1, 'voice': 1, 'system': 1}
+[bridge] 时间范围：2026-05-11T08:11:00+08:00 ~ 2026-05-14T06:34:00+08:00
+
+=== classify ===
+[classifier] 163 条 → out/classified.jsonl
+[classifier] 标签分布：{'question': 23, 'answer': 25, 'discussion': 40, 'announcement': 10, 'resource': 17, 'social': 22, 'submission': 26}
+
+=== link ===
+[linker] 163 条，命中挑战 108 条（66%）→ out/linked.jsonl
+
+=== detect ===
+[detector] 提交对 20 / 可能 280（覆盖 7%）
+[detector] 有提交的学生 18 人；缺件记录 7 条；命名异常 0 条
+[detector] → out/submissions.json
+
+=== qa ===
+[qa] 抽出 23 组问答（高质量 8），未答提问 0 条 → out/qa_pairs.json
+
+=== graph ===
+[graph] 节点 240 / 边 370 → out/class_graph.db
+[graph] 类型：{'Challenge': 14, 'Message': 163, 'QAPair': 23, 'Student': 20, 'Submission': 20}
+
+=== report ===
+[reporter] 周报 81 行 → out\reports\weekly_report.md
+[reporter] 快照 → out\reports\weekly_snapshot.json，C8 小结已生成
+
+=== nudge ===
+[nudger] 预警 {'deadline': 57, 'incomplete': 3, 'silent': 0, 'low_rate': 14} → out\reports\nudges.md
+
+[pipeline] 全链路完成。产物在 out/，报告在 out/reports/

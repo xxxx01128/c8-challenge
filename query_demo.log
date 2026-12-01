@@ -1,0 +1,54 @@
+
+Q: 刘衡慧提交了哪些挑战？
+A: 刘衡慧 共提交 1 个挑战
+   - {"挑战": "C8", "状态": "accepted", "齐全度": "100%", "文件": ["刘衡慧_C8_proposal.md", "刘衡慧_C8_demo.zip", "刘衡慧_C8_AI日志.md", "刘衡慧_C8_拿来说明.md", "刘衡慧_C8_AAR_W2.md"]}
+
+Q: C4 还有谁没交？
+A: C4 还有 19 人没交
+   - 何欢
+   - 冯凯
+   - 刘衡慧
+   - 吴迪
+   - 周舟
+
+Q: 最近一周谁最活跃？
+A: 最近 7 天发言最多的是 王五（14 条）
+   - {"name": "王五", "messages": 14}
+   - {"name": "孙悦", "messages": 11}
+   - {"name": "李四", "messages": 10}
+   - {"name": "周舟", "messages": 10}
+   - {"name": "吴迪", "messages": 9}
+
+Q: 关于 GitHub 的常见问题有哪些？
+A: 关于「GitHub」沉淀了 5 组问答
+   - {"Q": "有人知道 C4 的截止时间是几号吗？", "A": "可以看看GitHub 上的 sqlcipher 示例，我就是照着改的。", "score": 0.6}
+   - {"Q": "为什么我的AAR 模板结果和示例不一样？", "A": "可以看看GitHub 上的 sqlcipher 示例，我就是照着改的。", "score": 0.6}
+   - {"Q": "请问真实项目这一步怎么做？我跑出来一直报错。", "A": "我试过，真实项目要先装 GitHub Actions 再跑，不然会报错。", "score": 0.6}
+   - {"Q": "这个git 分支我推导不出来，有没有推荐的资料？", "A": "可以看看群文件里的模板，我就是照着改的。", "score": 0.45}
+   - {"Q": "请问commit 规范这一步怎么做？我跑出来一直报错。", "A": "可以看看老师上周的讲义，我就是照着改的。", "score": 0.45}
+
+Q: 刘衡慧的画像
+A: 刘衡慧：9 条消息，活跃 3 天，提交 1 个挑战，回答他人 0 次
+   - {"name": "刘衡慧", "wechat_id": "wxid_lhh", "major": "数据科学", "messages": 9, "active_days": 3, "first_seen": "2026-05-11", "last_seen": "2026-05-13", "submitted": ["C8"], "needs_revision": [], "asked": 1, "answered": 0, "helped_others": 1}
+
+Q: C8 的提交率是多少？
+A: C8 提交率 3/20（15%）
+   - {"submitted": ["刘衡慧", "赵艺涵", "陈晨"], "missing": ["何欢", "冯凯", "吴迪", "周舟", "唐棠", "孙悦", "张三", "徐宁", "李四", "林晓", "王五", "罗一", "胡可", "谢然", "郑楠", "马睿", "高远"]}
+
+Q: 谁帮了谁？
+A: 共 44 组帮助关系
+   - {"from": "王五", "to": "胡可", "count": 2}
+   - {"from": "胡可", "to": "王五", "count": 2}
+   - {"from": "刘衡慧", "to": "孙悦", "count": 1}
+   - {"from": "赵艺涵", "to": "罗一", "count": 1}
+   - {"from": "张三", "to": "罗一", "count": 1}
+
+Q: C6 缺件的同学是谁
+A: C6 已交但缺件的有 0 人
+
+Q: proposal 怎么写
+A: 没匹配到固定问法，按关键词检索到 4 条消息
+   - {"timestamp": "2026-05-12T10:34:00+08:00", "sender": "刘衡慧", "intent": "submission", "content": "刘衡慧_C8_proposal.md"}
+   - {"timestamp": "2026-05-12T12:19:00+08:00", "sender": "赵艺涵", "intent": "submission", "content": "赵艺涵_C8_proposal.md"}
+   - {"timestamp": "2026-05-12T13:03:00+08:00", "sender": "陈晨", "intent": "submission", "content": "陈晨_C8_proposal.md"}
+   - {"timestamp": "2026-05-12T17:36:00+08:00", "sender": "谢然", "intent": "submission", "content": "谢然_C2A_proposal.md"}

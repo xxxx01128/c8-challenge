@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "StudentProfile",
+  "type": "object",
+  "required": ["name", "wechat_id"],
+  "properties": {
+    "name": { "type": "string" },
+    "wechat_id": { "type": "string" },
+    "major": { "type": "string" },
+    "enrollment_date": { "type": "string" },
+    "messages": { "type": "integer" },
+    "active_days": { "type": "integer" },
+    "skill_tags": { "type": "array", "items": { "type": "string" } },
+    "submitted": { "type": "array", "items": { "type": "string" } },
+    "missing": { "type": "array", "items": { "type": "string" } }
+  },
+  "additionalProperties": true
+}

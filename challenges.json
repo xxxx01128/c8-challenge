@@ -1,0 +1,146 @@
+{
+  "version": 2,
+  "source": "Elite20 2026 春季班课程配置（脱敏后由 config/challenges.yaml 生成）",
+  "challenges": [
+    {
+      "id": "C1",
+      "name_cn": "课程资料获取与翻译",
+      "name_en": "Course Material Acquisition & Translation",
+      "level": "Bronze",
+      "due_date": "2026-05-03",
+      "keywords": ["C1", "翻译", "课程资料", "中文包", "术语表"],
+      "required": ["交付清单", "AI日志", "拿来说明", "复盘AAR"],
+      "file_patterns": ["*_C1_*.md", "*_C1_*.pdf", "*_C1_*.zip"]
+    },
+    {
+      "id": "C2",
+      "name_cn": "AI for Math 论文",
+      "name_en": "AI for Math Paper",
+      "level": "Silver",
+      "due_date": "2026-05-08",
+      "keywords": ["C2", "论文", "LaTeX", "AI4Math", "大纲"],
+      "required": ["论文PDF", "AI日志", "拿来说明"],
+      "file_patterns": ["*_C2_*.pdf", "*_C2_*.tex", "*_C2_*.md"]
+    },
+    {
+      "id": "C2A",
+      "name_cn": "C9：衡量 AGI 的认知能力",
+      "name_en": "C9 Cognitive Benchmark",
+      "level": "Silver",
+      "due_date": "2026-05-10",
+      "keywords": ["C2A", "C9", "AGI", "认知", "benchmark", "基线"],
+      "required": ["proposal", "AI日志", "拿来说明", "反思报告"],
+      "file_patterns": ["*_C2A_*", "*_C9_*"]
+    },
+    {
+      "id": "C3",
+      "name_cn": "群内高质量参与",
+      "name_en": "High-quality Group Participation",
+      "level": "Bronze",
+      "due_date": "2026-05-09",
+      "keywords": ["C3", "参与", "提问", "讨论", "群内"],
+      "required": ["参与记录", "AI日志"],
+      "file_patterns": ["*_C3_*"]
+    },
+    {
+      "id": "C3C",
+      "name_cn": "双人协作与技能迁移",
+      "name_en": "Pair Collaboration",
+      "level": "Silver",
+      "due_date": "2026-05-12",
+      "keywords": ["C3C", "双人", "协作", "互教", "技能迁移"],
+      "required": ["协作方案", "教学记录", "AAR", "AI日志"],
+      "file_patterns": ["*_C3C_*"]
+    },
+    {
+      "id": "C4",
+      "name_cn": "技能分享与传播",
+      "name_en": "Skill Sharing",
+      "level": "Silver",
+      "due_date": "2026-05-12",
+      "keywords": ["C4", "技能", "skill", "分享"],
+      "required": ["SKILL.md", "说明文档", "AI日志"],
+      "file_patterns": ["*_C4_*", "*.skill"]
+    },
+    {
+      "id": "C4A",
+      "name_cn": "技能提交自动评审",
+      "name_en": "Skill Auto Evaluation",
+      "level": "Gold",
+      "due_date": "2026-05-14",
+      "keywords": ["C4A", "评审", "评分", "rubric", "仪表板"],
+      "required": ["评审报告", "评审数据", "AI日志"],
+      "file_patterns": ["*_C4A_*"]
+    },
+    {
+      "id": "C4C",
+      "name_cn": "作业自动求解与排版",
+      "name_en": "Homework Solver",
+      "level": "Gold",
+      "due_date": "2026-05-14",
+      "keywords": ["C4C", "作业", "求解", "排版", "LaTeX"],
+      "required": ["作业PDF", "SKILL.md", "AI日志"],
+      "file_patterns": ["*_C4C_*"]
+    },
+    {
+      "id": "C5",
+      "name_cn": "GitHub Repository",
+      "name_en": "GitHub Repository",
+      "level": "Silver",
+      "due_date": "2026-05-15",
+      "keywords": ["C5", "github", "仓库", "repo", "README", "开源"],
+      "required": ["repo链接", "README", "AI日志"],
+      "file_patterns": ["*_C5_*"]
+    },
+    {
+      "id": "C5A",
+      "name_cn": "GitHub 入门与仓库理解",
+      "name_en": "GitHub Basics",
+      "level": "Bronze",
+      "due_date": "2026-05-15",
+      "keywords": ["C5A", "git", "commit", "branch", "clone"],
+      "required": ["仓库理解笔记", "AI日志"],
+      "file_patterns": ["*_C5A_*"]
+    },
+    {
+      "id": "C6",
+      "name_cn": "Web Application",
+      "name_en": "Web Application",
+      "level": "Gold",
+      "due_date": "2026-05-16",
+      "keywords": ["C6", "网页", "app", "部署", "链接", "前端"],
+      "required": ["应用链接", "源码", "AI日志", "截图"],
+      "file_patterns": ["*_C6_*"]
+    },
+    {
+      "id": "C6A",
+      "name_cn": "提交数据仪表盘",
+      "name_en": "Submission Dashboard",
+      "level": "Gold",
+      "due_date": "2026-05-16",
+      "keywords": ["C6A", "仪表盘", "看板", "数据"],
+      "required": ["仪表盘链接", "数据文件", "AI日志"],
+      "file_patterns": ["*_C6A_*"]
+    },
+    {
+      "id": "C7",
+      "name_cn": "内容传播",
+      "name_en": "Content Distribution",
+      "level": "Gold",
+      "due_date": "2026-05-17",
+      "keywords": ["C7", "公众号", "文章", "传播", "发布"],
+      "required": ["文章链接", "传播数据", "AI日志"],
+      "file_patterns": ["*_C7_*"]
+    },
+    {
+      "id": "C8",
+      "name_cn": "真实项目落地",
+      "name_en": "Real-World Project Execution",
+      "level": "Platinum",
+      "due_date": "2026-06-17",
+      "keywords": ["C8", "proposal", "真实项目", "立项", "AAR"],
+      "required": ["proposal", "demo", "AI日志", "拿来说明", "AAR"],
+      "file_patterns": ["*_C8_proposal.md", "*_C8_demo*", "*_C8_AI日志.md", "*_C8_拿来说明.md", "*_C8_AAR_*"]
+    }
+  ]
+}
